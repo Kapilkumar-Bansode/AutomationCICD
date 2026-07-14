@@ -31,7 +31,7 @@ public class StandAloneTest {
         prod.findElement(By.cssSelector(".card-body button:last-of-type")).click();
 
         wait.until(ExpectedConditions.visibilityOfElementLocated(By.cssSelector("#toast-container")));
-        wait.until(ExpectedConditions.invisibilityOfElementLocated(By.cssSelector("#toast-container")));
+        wait.until(ExpectedConditions.invisibilityOfElementLocated(By.cssSelector("#toast-container"))); 
         driver.findElement(By.xpath("(//button[@class='btn btn-custom'])[3]")).click();
         List<WebElement> cartProducts = driver.findElements(By.cssSelector(".cartSection h3"));
         boolean match = cartProducts.stream().anyMatch(cartProduct -> cartProduct.getText().equalsIgnoreCase(productName));

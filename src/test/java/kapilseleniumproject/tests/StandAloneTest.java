@@ -16,8 +16,6 @@ import java.util.List;
 public class StandAloneTest {
     public static void main(String[] args) {
 
-//New commands are simple 
-
         String productName = "ZARA COAT 3";
         WebDriver driver = new ChromeDriver();
         driver.manage().window().maximize();
